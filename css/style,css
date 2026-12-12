@@ -1,0 +1,19 @@
+
+body {
+    background-color: lightblue;
+}
+
+h1 {
+    color: darkblue;
+    text-align: center;
+}
+
+p {
+    color: black;
+    font-size: 18px;
+}
+img {
+    width: 300px;
+    height: auto;
+    border-radius: 10px;
+}
