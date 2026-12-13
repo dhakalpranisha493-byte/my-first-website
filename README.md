@@ -1,0 +1,13 @@
+# My First Website
+
+## Project Description
+This is my first website created using HTML, CSS and JavaScript.
+
+## Pages
+- Home Page (index.html)
+- About Page (about.html)
+- Contact Page (contact.html)
+
+## Created By
+Name: Pranisha Dhakal
+Roll Number: [35]
