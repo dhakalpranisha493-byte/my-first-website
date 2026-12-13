@@ -12,3 +12,4 @@ This is my first website created using HTML, CSS and JavaScript.
 Name: Pranisha Dhakal
 Roll Number: [35]
 This website is published using GitHub Pages.
+This project demonstrates basic web development and version control.
